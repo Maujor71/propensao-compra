@@ -1,0 +1,9 @@
+name: Pergunta
+description: Dúvida sobre método, dado ou resultado
+body:
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Pergunta
+    validations:
+      required: true
