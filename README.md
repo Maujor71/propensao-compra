@@ -1,5 +1,7 @@
 # Propensão de compra: ranking para contato com orçamento limitado
 
+[![CI](https://github.com/Maujor71/propensao-compra/actions/workflows/ci.yml/badge.svg)](https://github.com/Maujor71/propensao-compra/actions/workflows/ci.yml)
+
 Reimplementação própria do problema de cross-sell de seguros, com **dado simulado e rotulado como simulado** (50.000 clientes, verdade conhecida). A pergunta é operacional: quem contatar primeiro quando o orçamento alcança só uma fração da base?
 
 ![Lift e recall por parcela contatada](reports/figura_resumo.png)
